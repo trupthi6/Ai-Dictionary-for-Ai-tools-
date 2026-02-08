@@ -19,8 +19,8 @@ This project is a high-performance, visually immersive dictionary designed to de
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/Trupthi/ai-dictionary-interactive.git
-    cd ai-dictionary-interactive
+    git clone https://github.com/trupthi6/Ai-Dictionary-for-Ai-tools-.git
+    cd Ai-Dictionary-for-Ai-tools-
     ```
 
 2.  **Install dependencies**:
