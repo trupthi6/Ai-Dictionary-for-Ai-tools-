@@ -1,0 +1,94 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema",
+    "type": "object",
+    "properties": {
+        "tools": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "name",
+                    "description",
+                    "slug",
+                    "expertise",
+                    "website"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string",
+                        "title": "The name of the AI tool",
+                        "examples": [
+                            "ChatGPT"
+                        ]
+                    },
+                    "slug": {
+                        "type": "string",
+                        "title": "The slug of the AI tool",
+                        "examples": [
+                            "chatgpt"
+                        ],
+                        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "description": {
+                        "type": "string",
+                        "title": "A short description of the AI tool",
+                        "examples": [
+                            "An AI system developed by OpenAI..."
+                        ]
+                    },
+                    "expertise": {
+                        "type": "string",
+                        "title": "The primary capability or expertise of the tool",
+                        "examples": [
+                            "Conversational AI",
+                            "Image Generation"
+                        ]
+                    },
+                    "pricing": {
+                        "description": "Pricing model of the tool",
+                        "type": "string",
+                        "enum": [
+                            "Free",
+                            "Freemium",
+                            "Paid"
+                        ]
+                    },
+                    "use_cases": {
+                        "description": "List of specific tasks this tool is good for",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "getting_started": {
+                        "description": "Step-by-step guide on how to use the tool",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "efficiency_score": {
+                        "description": "Efficiency score of the tool (1-10)",
+                        "type": "number"
+                    },
+                    "example_input": {
+                        "description": "Example input prompt for simulation",
+                        "type": "string"
+                    },
+                    "example_output": {
+                        "description": "Example output result for simulation",
+                        "type": "string"
+                    },
+                    "website": {
+                        "type": "string",
+                        "title": "URL to the tool's website",
+                        "format": "uri"
+                    }
+                }
+            }
+        }
+    },
+    "required": [
+        "tools"
+    ]
+}

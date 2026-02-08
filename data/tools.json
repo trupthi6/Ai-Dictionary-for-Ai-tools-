@@ -1,0 +1,476 @@
+{
+    "tools": [
+        {
+            "name": "ChatGPT",
+            "slug": "chatgpt",
+            "description": "A conversational AI model developed by OpenAI that can generate human-like text based on context and past conversations.",
+            "expertise": "Conversational AI, Text Generation, Coding Assistance",
+            "website": "https://chat.openai.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "write blog post",
+                "debug code",
+                "explain concepts",
+                "draft emails",
+                "summarize text"
+            ],
+            "getting_started": [
+                "Go to chat.openai.com",
+                "Sign up for an account",
+                "Type your prompt in the message box",
+                "Interact with the AI to refine the output"
+            ],
+            "efficiency_score": 9.5,
+            "example_input": "Write a short poem about a robot learning to love.",
+            "example_output": "In circuits cold, a spark ignited,\nA feeling strange, yet uninvited.\nNo logic gate could parse the code,\nOf love's heavy, sweet, and silent load."
+        },
+        {
+            "name": "Claude",
+            "slug": "claude",
+            "description": "A family of foundation models developed by Anthropic, designed to be helpful, harmless, and honest.",
+            "expertise": "Long-form writing, Analysis, Reasoning",
+            "website": "https://claude.ai",
+            "pricing": "Freemium",
+            "use_cases": [
+                "analyze long documents",
+                "write code",
+                "creative writing",
+                "summarize text"
+            ],
+            "getting_started": [
+                "Sign up at claude.ai",
+                "Start a new chat",
+                "Upload a document or type a prompt",
+                "Receive detailed analysis"
+            ],
+            "efficiency_score": 9.2,
+            "example_input": "Summarize the key themes of 'Pride and Prejudice'.",
+            "example_output": "The main themes are love, reputation, class, and family. It critiques the societal expectations of 19th-century England, focusing on the pursuit of marriage."
+        },
+        {
+            "name": "Google Gemini",
+            "slug": "google-gemini",
+            "description": "Google's most capable AI models used to research, write, and plan.",
+            "expertise": "Research, Multimodal AI, Productivity",
+            "website": "https://gemini.google.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "research information",
+                "write content",
+                "analyze images",
+                "plan trips"
+            ],
+            "getting_started": [
+                "Go to gemini.google.com",
+                "Log in with Google",
+                "Ask questions or upload images",
+                "Integrate with Google Workspace"
+            ],
+            "efficiency_score": 8.8,
+            "example_input": "Plan a 3-day trip to Tokyo.",
+            "example_output": "Day 1: Explore Shibuya and Harajuku. Day 2: Visit Asakusa and Senso-ji Temple. Day 3: Experience teamLab Planets and Odaiba."
+        },
+        {
+            "name": "Midjourney",
+            "slug": "midjourney",
+            "description": "Generative AI service known for high-quality artistic image generation.",
+            "expertise": "High-quality AI Image Generation",
+            "website": "https://www.midjourney.com",
+            "pricing": "Paid",
+            "use_cases": [
+                "create art",
+                "design concepts",
+                "visualize ideas"
+            ],
+            "getting_started": [
+                "Join Discord server",
+                "Use /imagine command",
+                "Upscale preferred images"
+            ],
+            "efficiency_score": 9.8,
+            "example_input": "/imagine prompt: A futuristic city floating in the clouds, cyberpunk style --v 6.0",
+            "example_output": "[Image Generation Simulation] Grid of 4 high-detail cyberpunk cloud cities generated."
+        },
+        {
+            "name": "DALL·E",
+            "slug": "dall-e",
+            "description": "OpenAI's AI system for generating images from text descriptions.",
+            "expertise": "Image Generation from Text",
+            "website": "https://openai.com/dall-e",
+            "pricing": "Paid",
+            "use_cases": [
+                "generate illustrations",
+                "create marketing visuals"
+            ],
+            "getting_started": [
+                "Access via ChatGPT",
+                "Describe the image",
+                "Refine prompt for better results"
+            ],
+            "efficiency_score": 8.5,
+            "example_input": "An oil painting of a cat wearing a spacesuit.",
+            "example_output": "[Image Generation Simulation] A realistic oil painting style image of a cat in a NASA spacesuit."
+        },
+        {
+            "name": "GitHub Copilot",
+            "slug": "github-copilot",
+            "description": "Your AI pair programmer.",
+            "expertise": "Coding Assistance",
+            "website": "https://github.com/features/copilot",
+            "pricing": "Paid",
+            "use_cases": [
+                "autocomplete code",
+                "write unit tests",
+                "explain code"
+            ],
+            "getting_started": [
+                "Install extension in VS Code",
+                "Authenticate with GitHub",
+                "Start coding"
+            ],
+            "efficiency_score": 9.6,
+            "example_input": "// Function to calculate Fibonacci sequence",
+            "example_output": "function fibonacci(n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}"
+        },
+        {
+            "name": "Perplexity AI",
+            "slug": "perplexity-ai",
+            "description": "An AI-powered search engine that provides accurate answers with citations.",
+            "expertise": "Search, Research",
+            "website": "https://www.perplexity.ai",
+            "pricing": "Freemium",
+            "use_cases": [
+                "research topics",
+                "find cited sources",
+                "ask complex questions"
+            ],
+            "getting_started": [
+                "Go to perplexity.ai",
+                "Type your question",
+                "Read the answer and check sources",
+                "Ask follow-up questions"
+            ],
+            "efficiency_score": 9.4,
+            "example_input": "What are the health benefits of green tea?",
+            "example_output": "Green tea is rich in antioxidants called catechins. Studies suggest it may improve brain function, fat loss, and lower the risk of heart disease [1][2]."
+        },
+        {
+            "name": "Runway ML",
+            "slug": "runway-ml",
+            "description": "Advanced AI tools for video editing and generation.",
+            "expertise": "AI Video Editing & Generation",
+            "website": "https://runwayml.com",
+            "pricing": "Paid",
+            "use_cases": [
+                "text to video",
+                "video to video",
+                "inpainting"
+            ],
+            "getting_started": [
+                "Select Gen-2 tool",
+                "Enter prompt or upload image",
+                "Generate video"
+            ],
+            "efficiency_score": 9.0,
+            "example_input": "A cinematic shot of a car driving through a neon city at night.",
+            "example_output": "[Video Generation Simulation] 4-second clip of a sports car in a rainy neon city."
+        },
+        {
+            "name": "Canva AI",
+            "slug": "canva-ai",
+            "description": "Magic Studio tools within Canva for AI-powered design.",
+            "expertise": "Graphic Design, Presentations",
+            "website": "https://www.canva.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "design presentations",
+                "edit photos",
+                "generate images from text"
+            ],
+            "getting_started": [
+                "Open Canva",
+                "Use Magic Switch or Magic Media",
+                "Describe your design needs"
+            ],
+            "efficiency_score": 8.9,
+            "example_input": "Create a birthday invitation for a 5-year-old.",
+            "example_output": "[Design Simulation] A colorful template with balloons and 'Happy Birthday' text generated."
+        },
+        {
+            "name": "Grammarly",
+            "slug": "grammarly",
+            "description": "AI writing assistance for grammar, clarity, and tone.",
+            "expertise": "Grammar, Clarity, Tone Improvement",
+            "website": "https://www.grammarly.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "check grammar",
+                "improve writing tone",
+                "fix spelling",
+                "clarify sentences"
+            ],
+            "getting_started": [
+                "Install browser extension",
+                "Write in any text field",
+                "Accept suggestions to improve text"
+            ],
+            "efficiency_score": 9.3,
+            "example_input": "Their going to the store over there.",
+            "example_output": "Correction: *They're* going to the store over there."
+        },
+        {
+            "name": "Jasper AI",
+            "slug": "jasper-ai",
+            "description": "AI platform designed for marketing and brand content generation.",
+            "expertise": "Marketing, Content Writing",
+            "website": "https://www.jasper.ai",
+            "pricing": "Paid",
+            "use_cases": [
+                "write marketing copy",
+                "create social media posts",
+                "write blog articles"
+            ],
+            "getting_started": [
+                "Choose a template",
+                "Input topic and brand voice",
+                "Generate high-converting copy"
+            ],
+            "efficiency_score": 8.7,
+            "example_input": "Write a Facebook ad for organic dog food.",
+            "example_output": "Treat your pup to the best! 🐶 Our organic dog food is packed with nutrients and love. Shop now for 20% off!"
+        },
+        {
+            "name": "ElevenLabs",
+            "slug": "elevenlabs",
+            "description": "The most realistic AI text-to-speech and voice cloning software.",
+            "expertise": "AI Voice Generation",
+            "website": "https://elevenlabs.io",
+            "pricing": "Freemium",
+            "use_cases": [
+                "voiceovers",
+                "audiobooks",
+                "voice cloning"
+            ],
+            "getting_started": [
+                "Select a voice",
+                "Input text",
+                "Generate audio file"
+            ],
+            "efficiency_score": 9.7,
+            "example_input": "Reading: 'The quick brown fox jumps over the lazy dog.'",
+            "example_output": "[Audio Simulation] High-fidelity speech generated in 'Adam' voice."
+        },
+        {
+            "name": "Notion AI",
+            "slug": "notion-ai",
+            "description": "Integrated AI assistant within Notion for notes and documentation.",
+            "expertise": "Notes, Planning, Documentation",
+            "website": "https://www.notion.so/product/ai",
+            "pricing": "Paid",
+            "use_cases": [
+                "summarize notes",
+                "brainstorm ideas",
+                "translate text",
+                "improve writing"
+            ],
+            "getting_started": [
+                "Enable Notion AI in your workspace",
+                "Press 'Space' key",
+                "Select a command like 'Summarize' or 'Draft blog post'"
+            ],
+            "efficiency_score": 8.8,
+            "example_input": "Summarize this meeting note.",
+            "example_output": "Action items: 1. Update homepage. 2. Email client. 3. Schedule follow-up."
+        },
+        {
+            "name": "Otter.ai",
+            "slug": "otter-ai",
+            "description": "AI meeting assistant for notes and transcription.",
+            "expertise": "Meeting Transcription",
+            "website": "https://otter.ai",
+            "pricing": "Freemium",
+            "use_cases": [
+                "record meetings",
+                "transcribe interviews",
+                "generate summaries"
+            ],
+            "getting_started": [
+                "Connect to calendar",
+                "Auto-join meetings",
+                "Review real-time transcript"
+            ],
+            "efficiency_score": 8.6,
+            "example_input": "Record 30 min Zoom meeting.",
+            "example_output": "[Transcript Simulation] Speaker A: 'Welcome everyone...' Speaker B: 'Thanks for having me.' (Full transcript generated)"
+        },
+        {
+            "name": "Synthesia",
+            "slug": "synthesia",
+            "description": "Create professional AI videos from text in minutes.",
+            "expertise": "AI Avatar Videos",
+            "website": "https://www.synthesia.io",
+            "pricing": "Paid",
+            "use_cases": [
+                "training videos",
+                "marketing clips",
+                "presentations"
+            ],
+            "getting_started": [
+                "Select an avatar",
+                "Type script",
+                "Generate video"
+            ],
+            "efficiency_score": 9.1,
+            "example_input": "Script: 'Welcome to our company training module.'",
+            "example_output": "[Video Simulation] Professional avatar speaking the script with lip-sync."
+        },
+        {
+            "name": "Uizard",
+            "slug": "uizard",
+            "description": "A rapid AI-powered UI design tool used for designing wireframes, mockups, and prototypes in minutes.",
+            "expertise": "UI/UX Design",
+            "website": "https://uizard.io",
+            "pricing": "Freemium",
+            "use_cases": [
+                "app design",
+                "website mockups",
+                "wireframing"
+            ],
+            "getting_started": [
+                "Upload a hand-drawn sketch or use text prompt",
+                "Uizard converts it to editable UI",
+                "Customize components",
+                "Export to code or image"
+            ],
+            "efficiency_score": 8.5,
+            "example_input": "Design a login screen for a travel app.",
+            "example_output": "[UI Simulation] Mobile screen with email/password fields and a 'Login' button on a beach background."
+        },
+        {
+            "name": "Stable Diffusion",
+            "slug": "stable-diffusion",
+            "description": "A deep learning, text-to-image model released in 2022. It is primarily used to generate detailed images conditioned on text descriptions.",
+            "expertise": "Image Generation",
+            "website": "https://stability.ai",
+            "pricing": "Free",
+            "use_cases": [
+                "generate images locally",
+                "create art",
+                "modify images"
+            ],
+            "getting_started": [
+                "Install a Stable Diffusion interface (like Automatic1111) or use a web host",
+                "Enter a text prompt describing the image",
+                "Adjust settings like steps and CFG scale",
+                "Generate image"
+            ],
+            "efficiency_score": 8.8,
+            "example_input": "A photograph of an astronaut riding a horse on Mars.",
+            "example_output": "[Image Generation Simulation] Realistic image of astronaut on horse with red planet background."
+        },
+        {
+            "name": "Microsoft Copilot",
+            "slug": "microsoft-copilot",
+            "description": "Your everyday AI companion for work and life, integrated into Microsoft 365.",
+            "expertise": "Office Work, Coding, Automation",
+            "website": "https://copilot.microsoft.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "draft emails in Outlook",
+                "create PowerPoint decks",
+                "analyze Excel data"
+            ],
+            "getting_started": [
+                "Open Copilot in Windows or Edge",
+                "Sign in with Microsoft account",
+                "Ask to perform tasks across Office apps"
+            ],
+            "efficiency_score": 9.0,
+            "example_input": "Create a summary of my last 5 emails from John.",
+            "example_output": "John sent 5 emails about the project deadline. He requested an update by Friday and shared the new design specs."
+        },
+        {
+            "name": "Elicit",
+            "slug": "elicit",
+            "description": "AI research assistant using language models.",
+            "expertise": "Academic Research Assistant",
+            "website": "https://elicit.org",
+            "pricing": "Freemium",
+            "use_cases": [
+                "find papers",
+                "summarize abstract",
+                "extract data"
+            ],
+            "getting_started": [
+                "Ask a research question",
+                "Review table of papers",
+                "Filter results"
+            ],
+            "efficiency_score": 9.2,
+            "example_input": "What is the impact of sleep on memory consolidation?",
+            "example_output": "Summary of 4 papers: Sleep plays a crucial role in memory consolidation, particularly for declarative memories. REM sleep is associated with emotional memory processing."
+        },
+        {
+            "name": "Zapier AI",
+            "slug": "zapier-ai",
+            "description": "AI features to automate workflows easily.",
+            "expertise": "Workflow Automation",
+            "website": "https://zapier.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "connect apps",
+                "automate tasks",
+                "build AI bots"
+            ],
+            "getting_started": [
+                "Describe a workflow in plain text",
+                "Zapier builds the Zap",
+                "Activate automation"
+            ],
+            "efficiency_score": 9.1,
+            "example_input": "When I get a new lead in Facebook Ads, send me an email.",
+            "example_output": "[Automation Created] Trigger: New Lead (Facebook). Action: Send Email (Gmail)."
+        },
+        {
+            "name": "Tabnine",
+            "slug": "tabnine",
+            "description": "AI assistant for software developers.",
+            "expertise": "AI Coding Assistant",
+            "website": "https://www.tabnine.com",
+            "pricing": "Freemium",
+            "use_cases": [
+                "code prediction",
+                "privacy-focused coding"
+            ],
+            "getting_started": [
+                "Install IDE extension",
+                "Train on your repo (optional)",
+                "Code faster"
+            ],
+            "efficiency_score": 8.7,
+            "example_input": "function add(a, b) {",
+            "example_output": "  return a + b;\n}"
+        },
+        {
+            "name": "Copy.ai",
+            "slug": "copy-ai",
+            "description": "AI tool for generating marketing copy and social media content.",
+            "expertise": "Copywriting, Social Media Captions",
+            "website": "https://www.copy.ai",
+            "pricing": "Freemium",
+            "use_cases": [
+                "write ad copy",
+                "generate blog outlines",
+                "create captions"
+            ],
+            "getting_started": [
+                "Choose a workflow",
+                "Enter context about your product",
+                "Generate multiple variations"
+            ],
+            "efficiency_score": 8.5,
+            "example_input": "Write an Instagram caption for a new coffee blend.",
+            "example_output": "Wake up and smell the magic! ☕✨ Introducing our new Midnight Roast – smooth, bold, and ready to fuel your day. #CoffeeLover #MorningVibes"
+        }
+    ]
+}
