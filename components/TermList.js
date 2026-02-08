@@ -54,3 +54,4 @@ export default function TermList({ terms, isShowingTerm, onSelectTermSlug }) {
       </div>
    )
 }
+

@@ -29,3 +29,4 @@ export function splitText(element) {
 
     return element.querySelectorAll('.word')
 }
+

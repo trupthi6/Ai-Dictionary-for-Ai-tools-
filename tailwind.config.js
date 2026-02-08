@@ -17,14 +17,14 @@ module.exports = {
             "ai-cyan": "#06b6d4",
             "ai-purple": "#8b5cf6",
 
-            // Legacy NHS Colors (kept for compatibility)
-            "nhsuk-text": "#212b32",
-            "nhsuk-secondary-text": "#4c6272",
-            "nhsuk-link": "#005eb8",
-            "nhsuk-focus": "#ffeb3b",
-            "nhsuk-border": "#d8dde0",
-            "nhsuk-button": "#007f3b",
-            "nhsuk-blue": "#005eb8",
+            // Legacy Colors (kept for compatibility during migration)
+            "legacy-text": "#212b32",
+            "legacy-secondary-text": "#4c6272",
+            "legacy-link": "#005eb8",
+            "legacy-focus": "#ffeb3b",
+            "legacy-border": "#d8dde0",
+            "legacy-button": "#007f3b",
+            "legacy-blue": "#005eb8",
 
             'blue': {
                '50': '#f2f7fb',
@@ -72,3 +72,4 @@ module.exports = {
       require('@tailwindcss/forms')
    ],
 }
+

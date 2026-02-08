@@ -10,3 +10,4 @@ export const currentTermSlugState = atom({
    key: 'currentTermSlugState',
    default: null
 })
+

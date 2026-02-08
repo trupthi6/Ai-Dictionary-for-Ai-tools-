@@ -1,7 +1,9 @@
 {
-  "name": "nhsx-ai-dictionary",
-  "version": "0.1.0",
+  "name": "ai-dictionary-interactive",
+  "version": "1.0.0",
   "private": true,
+  "author": "Trupthi",
+  "description": "A modern, interactive AI dictionary featuring 3D elements and cinematic animations.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
