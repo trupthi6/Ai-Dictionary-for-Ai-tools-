@@ -33,7 +33,7 @@ This project is a high-performance, visually immersive dictionary designed to de
     npm run dev
     ```
 
-4.  Open [http://localhost:3000](http://localhost:3000) to view the application.
+4.  Open https://ai-tool-benchmark-platform.vercel.app/  to view the application.
 
 ## 🛠️ Stack
 
